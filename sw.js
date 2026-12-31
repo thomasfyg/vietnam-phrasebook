@@ -5,7 +5,7 @@
    old and new files.
    Other apps live on the same site in other folders: this worker only ever touches caches named "vnphrase-...",
    and only answers for files inside its own folder. */
-const VERSION = "v2";
+const VERSION = "v3";
 const CACHE = "vnphrase-" + VERSION;
 const PAGE = "./index.html";
 /* every file the app needs; one missing file fails the install and the old version stays */

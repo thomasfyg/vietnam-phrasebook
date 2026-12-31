@@ -8,12 +8,12 @@
 
 /* One calm green on plain paper; brick red only for Emergency. The Vietnamese is the biggest thing on every screen. */
 :root{
-  --paper:#F5F5F0; --surface:#FFFFFF; --ink:#14241E; --muted:#51625A; --line:#D9DDD5; --accent:#1C5F4C; --on-accent:#FFFFFF; --tint:#E4EDE7; --alert:#9C3324; --on-alert:#FFFFFF; --alert-tint:#F7E7E2;
+  --paper:#F5F5F0; --surface:#FFFFFF; --ink:#14241E; --muted:#51625A; --line:#D9DDD5; --accent:#1C5F4C; --on-accent:#FFFFFF; --tint:#E4EDE7; --alert:#9C3324; --on-alert:#FFFFFF; --alert-tint:#F7E7E2; --block:#9C3324; --on-block:#FFFFFF;
   --safe-t:env(safe-area-inset-top, 0px); --safe-b:env(safe-area-inset-bottom, 0px);
   color-scheme:light;
 }
 @media (prefers-color-scheme: dark){
-  :root{--paper:#101614; --surface:#1A2320; --ink:#EDF2EE; --muted:#A3B3AB; --line:#2E3A35; --accent:#8CCBB3; --on-accent:#0E1F19; --tint:#22332D; --alert:#F0A08F; --on-alert:#2B0D07; --alert-tint:#3A211C; color-scheme:dark}
+  :root{--paper:#101614; --surface:#1A2320; --ink:#EDF2EE; --muted:#A3B3AB; --line:#2E3A35; --accent:#8CCBB3; --on-accent:#0E1F19; --tint:#22332D; --alert:#F0A08F; --on-alert:#2B0D07; --alert-tint:#3A211C; --block:#8A3325; --on-block:#FFFFFF; color-scheme:dark}
 }
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
@@ -41,7 +41,7 @@ h2{font-size:.9375rem;font-weight:600;color:var(--muted);margin:24px 0 8px}
 .rest .rows+.tiles{margin-top:20px}
 .tile{display:flex;flex-direction:column;justify-content:space-between;gap:14px;width:100%;height:100%;min-height:104px;padding:14px;border-radius:16px;background:var(--surface);border:1px solid var(--line);font-weight:500;line-height:1.25}
 .tile .ic{width:28px;height:28px;color:var(--accent)}
-.tile-emergency{background:var(--alert);border-color:var(--alert);color:var(--on-alert);font-weight:600}
+.tile-emergency{background:var(--block);border-color:var(--block);color:var(--on-block);font-weight:600}
 .tile-emergency .ic{color:inherit}
 .none{padding:24px 0;color:var(--muted)}
 
@@ -63,7 +63,7 @@ main{padding-top:0}
 .row b{font-weight:500;font-size:1.0625rem;line-height:1.35}
 .row span{color:var(--muted);font-size:.9375rem;margin-top:2px}
 .row:active,.tile:active,.calls a:active{background:var(--tint)}
-.tile-emergency:active{background:var(--alert);opacity:.85}
+.tile-emergency:active{background:var(--block);opacity:.85}
 .word{display:grid;grid-template-columns:1fr 1.2fr;gap:12px;padding:12px 16px;align-items:baseline}
 .word b{font-weight:600}
 .word span{color:var(--muted)}
