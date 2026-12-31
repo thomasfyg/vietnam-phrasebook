@@ -37,7 +37,7 @@ VN.search = q => {
     if (starts(en, words)) hits.push({ p, rank: 0 });
     else if (starts(rest, words)) hits.push({ p, rank: 1 });
     else if (p.list) {
-      const o = LISTS[p.list].findIndex(x => starts(VN.fold(x[0]) + " " + VN.fold(x[1]), words));
+      const o = LISTS[p.list].findIndex(x => { const o = VN.fold(x[0]) + " " + VN.fold(x[1]); return words.some(w => starts(o, [w])) && starts(rest + " " + o, words); });
       if (o >= 0) hits.push({ p, rank: 2, pick: o });
     }
   }
